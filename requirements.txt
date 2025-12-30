@@ -2,3 +2,6 @@ Flask
 itsdangerous
 qrcode
 Pillow
+psutil
+gunicorn
+
